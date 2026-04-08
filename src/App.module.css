@@ -1,0 +1,87 @@
+.app {
+  min-height: 100vh;
+  background-color: #cce8f4;
+  padding: 24px 32px 48px;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  box-sizing: border-box;
+}
+
+.title {
+  text-align: center;
+  font-size: 36px;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin: 0 0 28px;
+}
+
+.cardsGrid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 36px;
+}
+
+.sectionTitle {
+  text-align: center;
+  font-size: 22px;
+  font-weight: 600;
+  color: #1a1a2e;
+  margin: 0 0 16px;
+}
+
+.total {
+  text-align: center;
+  font-size: 20px;
+  font-weight: 600;
+  color: #1a1a2e;
+  margin: 24px 0 32px;
+}
+
+.tableWrapper {
+  max-width: 760px;
+  margin: 0 auto 40px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+}
+
+.table thead tr {
+  background: #f5f5f5;
+}
+
+.table th {
+  padding: 14px 20px;
+  text-align: left;
+  font-size: 15px;
+  font-weight: 700;
+  color: #333;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.table td {
+  padding: 13px 20px;
+  font-size: 15px;
+  color: #333;
+  border-bottom: 1px solid #eeeeee;
+}
+
+.table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.table tbody tr:hover {
+  background: #f0f8ff;
+}
+
+.emptyRow {
+  text-align: center;
+  color: #999;
+  font-style: italic;
+}

@@ -1,0 +1,94 @@
+
+body {
+  margin: 0;
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(135deg, #e0e7ff 0%, #f0fdfa 100%);
+  min-height: 100vh;
+  color: #22223b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 24px 70px;
+  background: rgba(255,255,255,0.85);
+  border-radius: 24px;
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.12);
+}
+
+.mainTitle {
+  text-align: center;
+  font-size: 56px;
+  font-weight: 800;
+  color: #3b82f6;
+  margin-bottom: 40px;
+  letter-spacing: -2px;
+  text-shadow: 0 2px 12px #3b82f633;
+}
+
+.cardWrapper {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 32px;
+  margin-bottom: 50px;
+}
+
+.teamTitle {
+  text-align: center;
+  font-size: 42px;
+  font-weight: 700;
+  color: #6366f1;
+  margin-bottom: 25px;
+  letter-spacing: -1px;
+}
+
+.totalTitle {
+  text-align: center;
+  font-size: 36px;
+  font-weight: 700;
+  color: #0ea5e9;
+  margin-top: 45px;
+  margin-bottom: 20px;
+}
+
+.countTitle {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 700;
+  color: #f59e42;
+  margin-bottom: 20px;
+}
+
+.pokemonTable {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #f8fafc;
+  overflow: hidden;
+  border-radius: 16px;
+  box-shadow: 0 2px 16px 0 rgba(59, 130, 246, 0.08);
+}
+
+
+.pokemonTable th,
+.pokemonTable td {
+  border: 1px solid #e0e7ef;
+  padding: 18px 12px;
+  text-align: center;
+  font-size: 18px;
+  transition: background 0.2s;
+}
+
+.pokemonTable th {
+  background-color: #e0e7ff;
+  font-weight: 700;
+  color: #3730a3;
+}
+
+.pokemonTable tr:hover td {
+  background: #f1f5f9;
+}
